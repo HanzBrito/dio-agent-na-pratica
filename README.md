@@ -102,7 +102,7 @@ Objetivo: [tirar uma ideia do papel].
 <img width="615" height="522" alt="image" src="https://github.com/user-attachments/assets/9f973faa-9755-4fb5-92f8-f1b4ab5b4ebc" />
 <img width="636" height="299" alt="image" src="https://github.com/user-attachments/assets/46f39cbe-8c01-40b5-8b52-7a8ba13fe79c" />
 
-
+(Criei este plano de estudo Google Antigrativy no plano Free)
 
 ### Como foi para você
 
